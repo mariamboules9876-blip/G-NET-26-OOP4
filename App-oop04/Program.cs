@@ -1,0 +1,10 @@
+﻿namespace App_oop04
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, World!");
+        }
+    }
+}
